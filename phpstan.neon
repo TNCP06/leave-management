@@ -1,0 +1,11 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 5
+    paths:
+        - app
+    # State machine spatie memakai properti statis $name yang diisi runtime;
+    # abaikan noise yang tidak relevan dengan korektnes domain.
+    ignoreErrors: []
+    reportUnmatchedIgnoredErrors: false
